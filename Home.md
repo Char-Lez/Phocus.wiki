@@ -6,4 +6,4 @@ This foundation is intended to make web applications easy to make, for the progr
 
 However, make no mistake, the first line of defense is programmer discipline.  A disciplined programmer will, in general, write good code.  But no programmer is perfect, and code is often exposed to data which may be outside the allowed ranges.  The foundation makes it easy to confirm the data conforms to your specifications.
 
-Best practices for a `public method`
+Best practices for a [[public method]]
