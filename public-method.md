@@ -9,14 +9,14 @@ My foundation suggests that you use the [JavaDoc](https://en.wikipedia.org/wiki/
 # Exception Handling
 Best practice is to put all executable code into a structure that will catch all thrown Exception, Error or [[fault]] objects and gracefully handle them.  In general, all you need to do is properly link the $previous_exception and my foundation will properly maintain the exception stack and, if appropriate, display it.
 
-`try {
+<pre>try {
 // CODE HERE
 }
 catch (Throwable $previous_exception)
 {
   throw new fault('Exception message', 'Exception Data', $previous_exception);
 } // try
-`
+</pre>
 
 # Code
 When creating a public method's code it is best to keep in mind this simple forumula:
@@ -25,7 +25,7 @@ When creating a public method's code it is best to keep in mind this simple foru
 * Output
 
 ### Input
-The inout stage is where you collect all the data your process will need.  Because this data may come from untrusted sources the best practice is to confirm the method received the expected data.  At each step you will remove ambiguity, and thus errors.  It is import to note our only goal is to collect all the information needed, but not to attempt to interpret it or perform computations upon it.
+The input stage is where you collect all the data your process will need.  Because this data may come from untrusted sources the best practice is to confirm the method received the expected data.  At each step you will remove ambiguity, and thus errors.  It is import to note our only goal is to collect all the information needed, but not to attempt to interpret it or perform computations upon it.
 
 The input stage consists of these possible steps:
 1. Confirm global types
