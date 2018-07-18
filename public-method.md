@@ -9,7 +9,8 @@ My foundation suggests that you use the [JavaDoc](https://en.wikipedia.org/wiki/
 # Exception Handling
 Best practice is to put all executable code into a structure that will catch all thrown Exception, Error or [[fault]] objects and gracefully handle them.  In general, all you need to do is properly link the $previous_exception and my foundation will properly maintain the exception stack and, if appropriate, display it.
 
-<pre>try {
+<pre>try
+{
 // CODE HERE
 }
 catch (Throwable $previous_exception)
@@ -55,8 +56,43 @@ Interpreting values generally means changing types or formats to facilitate the 
 The output stage is simply where you take the final product of the process stage and format properly for the output of this process.  The goal is to return a finished product that can be immediately used by follow on methods, if possible.
 
 
-## EXAMPLE
-`public function SOMETHING($data)
+# EXAMPLE
+<pre>
+/**
+* JavaDoc documentation here
+*
+* @param $data [string]
+*/
+public function SOMETHING($data)
 {
-
-} // SOMETHING()`
+  try
+  {
+    // INPUT
+    // - Global declarations go here if any
+    //
+    confirm_string($data);
+    //
+    // Load a template
+    $template=new template('foo.tem');
+    //
+    //
+    // PROCESS
+    $data=strtoupper($data);
+    $template->token_add('data', $data);
+    //
+    //
+    // OUTPUT
+    // - Save data to a file here
+    //
+    // - Save data to the database here
+    //
+    // - Send data to the output stream here (See the [[print once]] principle)
+    //
+    // - Send data back to the caller
+    return $template->render();
+  }
+  catch (throwable $previous_exception)
+  {
+    throw new fault('What went wrong', 'Useful debugging data', $previous_exception);
+  } // try
+} // SOMETHING()</pre>
