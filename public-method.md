@@ -11,7 +11,7 @@ Best practice is to put all executable code into a structure that will catch all
 
 <pre>try
 {
-// CODE HERE
+  // CODE HERE
 }
 catch (Throwable $previous_exception)
 {
