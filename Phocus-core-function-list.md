@@ -6,6 +6,7 @@ This is the list of functions in the phocus core
 * fetch()
 * generic_HTML($debug_info='')
 * backtrace_origin($backtrace, $line)
+* confirm_cookie_element($target)
 * confirm_get_element($target)
 * confirm_args($arg_count, $target)
 * confirm_array_element($needle, $haystack)
