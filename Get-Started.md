@@ -3,12 +3,12 @@ Getting Started with Phocus is fairly straight forward.
 **Step 1:** [[install]] Phocus
 
 This will, among other things, leave you with a directory structure that looks like this:
-    /classes/
-    /classes/_core/
-    /classes/_library/
-    /public_html/
-    /templates/
-    /templates/_core/
+        /classes/
+        /classes/_core/
+        /classes/_library/
+        /public_html/
+        /templates/
+        /templates/_core/
 
 
 **Step 2:** Create your application phocus file
