@@ -4,7 +4,6 @@ Getting Started with Phocus is fairly straight forward.
 
 This will, among other things, leave you with a directory structure that looks like this:
 `/classes/`  
-
 `/classes/_core/`  
 
 `/classes/_library/`  
