@@ -23,7 +23,7 @@ This is the public executable and does not need to be modified in any way, but m
 
 *In `/classes/` create a file with the exact same name as your application
 *Inside this file you must create a class with the same name as the application that extends phocus_application
-*Also create `public function authenticate_id_password($ID, $password)`  (See [[To  Do]])
+*Also create `public function authenticate_id_password($ID, $password)`  (See [[To Do]])
 
 
 **Step 4:** Configure the ini file
