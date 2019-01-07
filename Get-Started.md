@@ -13,33 +13,33 @@ This will, among other things, leave you with a directory structure that looks l
 
 **Step 2:** Create your application phocus file
 
-*In the directory /public_html/ create a file with the name of your application.
-*Copy the content of phocus.php into this file. (See [[To Do]], this needs to be fixed)
+*In the directory `/public_html/` create a file with the name of your application.
+*Copy the content of `phocus.php` into this file. (See [[To Do]], this needs to be fixed)
 
 This is the public executable and does not need to be modified in any way, but must be present for Phocus to work.
 
 
 **Step 3:** Create your application class file
 
-*In /classes/ create a file with the exact same name as your application
+*In `/classes/` create a file with the exact same name as your application
 *Inside this file you must create a class with the same name as the application that extends phocus_application
-*Also create the function public function authenticate_id_password($ID, $password)  (See [[To  Do]])
+*Also create `public function authenticate_id_password($ID, $password)`  (See [[To  Do]])
 
 
 **Step 4:** Configure the ini file
 
 *From your favorite web browser run the application.
 
-This should show the standard .ini file editor.
+This should show the standard `.ini` file editor.
 Make your edits.
 Do your testing.
 
-When you're satisfied the .ini file is correct proceed to step 5
+When you're satisfied the `.ini` file is correct proceed to step 5
 
 
 **Step 5:** Write the DISPLAY command
 
-*Edit the application class file again and add function public function DISPLAY()
+*Edit the application class file again and add `function public function DISPLAY()`
 
 
 Congratulations, you're finished.
