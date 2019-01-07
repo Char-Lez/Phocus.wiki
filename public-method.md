@@ -4,7 +4,7 @@ Each method comes with three main sections:
 1. Code
 
 # Documentation
-My foundation suggests that you use the [JavaDoc](https://en.wikipedia.org/wiki/Javadoc) standard.
+Phocus suggests that you use the [JavaDoc](https://en.wikipedia.org/wiki/Javadoc) standard.
 
 # Exception Handling
 Best practice is to put all executable code into a structure that will catch all thrown Exception, Error or [[fault]] objects and gracefully handle them.  In general, all you need to do is properly link the $previous_exception and my foundation will properly maintain the exception stack and, if appropriate, display it.
