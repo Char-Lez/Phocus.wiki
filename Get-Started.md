@@ -1,23 +1,50 @@
 Getting Started with Phocus is fairly straight forward.
 
-Once you have installed the code, you create your application.
+**Step 1:** [[install]] Phocus
 
-in ./public_html/ create a file.  For example: application.php
-Copy the content of phocus.php into this file. (See To Do, this needs to be fixed)
-This is the public executable and does not need to be modified in any way.
+This will, among other things, leave you with a directory structure that looks like this:
+/classes/
+/classes/_core/
+/classes/_library/
+/public_html/
+/templates/
+/templates/_core/
 
-Then in ../classes/ create a file with the exact same name.
-Inside this file you must create a class with the same name as the executable
 
-Example:
-class letter extends phocus_application
+**Step 2:** Create your application phocus file
 
-In this class create the function public function authenticate_id_password($ID, $password)
+*In the directory /public_html/ create a file with the name of your application.
+*Copy the content of phocus.php into this file. (See [[To Do]], this needs to be fixed)
 
-From your favorite web browser run the application.  This should show the standard .ini file editor.  Make your edits.  Do your testing.
+This is the public executable and does not need to be modified in any way, but must be present for Phocus to work.
 
-When you're satisfied the .ini file is correct, edit the application class file again and add this function public function DISPLAY()
 
+**Step 3:** Create your application class file
+
+*In /classes/ create a file with the exact same name as your application
+*Inside this file you must create a class with the same name as the application that extends phocus_application
+*Also create the function public function authenticate_id_password($ID, $password)
+
+
+**Step 4:** Configure the ini file
+
+*From your favorite web browser run the application.
+
+This should show the standard .ini file editor.
+Make your edits.
+Do your testing.
+
+When you're satisfied the .ini file is correct proceed to step 5
+
+
+**Step 5:** Write the DISPLAY command
+
+*Edit the application class file again and add function public function DISPLAY()
+
+
+Congratulations, you're finished.
+
+Below is an example application called "Hello".  It doesn't do anything except display "Hello".  Use this as a guide.
 
 <?php // application.php
 	//
