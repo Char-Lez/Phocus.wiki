@@ -46,7 +46,7 @@ Congratulations, you're finished.
 
 Below is an example application called "Hello".  It doesn't do anything except display "Hello".  Use this as a guide.
 
-        // hello.php
+// hello.php
 	//
 	//
 	class hello extends phocus_application
