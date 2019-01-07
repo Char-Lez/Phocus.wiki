@@ -46,10 +46,10 @@ Congratulations, you're finished.
 
 Below is an example application called "Hello".  It doesn't do anything except display "Hello".  Use this as a guide.
 
-<?php // application.php
+        // hello.php
 	//
 	//
-	class application extends phocus_application
+	class hello extends phocus_application
 	{
 		public function authenticate_id_password($ID, $password)
 		{
@@ -105,6 +105,5 @@ Below is an example application called "Hello".  It doesn't do anything except d
 				throw new phocus_fault('Could not DISPLAY', origin(), $e);
 			} // try
 		} // DISPLAY
-	} // letter
-?>
+	} // hello
 
