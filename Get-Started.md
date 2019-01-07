@@ -98,7 +98,7 @@ Below is an example application called "Hello".  It doesn't do anything except d
 				confirm_args($arg_count, 0);
 				//
 				//
-				return "Hello";
+				return 'Hello';
 			}
 			catch (Throwable $e)
 			{
