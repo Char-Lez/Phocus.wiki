@@ -1,6 +1,6 @@
 Installing Phocus is a matter of setting up the proper directory structure, and then copying the files into it.
 
-**Structure:**
+**Structure:**  
 `/classes/`  
 `/classes/_core/`  
 `/classes/_library/`  
