@@ -1,6 +1,6 @@
 Getting Started with Phocus is fairly straight forward.
 
-**Step 1:** [[install]] Phocus
+**Step 1:** [[Install]] Phocus
 
 This will, among other things, leave you with a directory structure that looks like this:
 `/classes/`  
