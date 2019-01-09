@@ -3,12 +3,12 @@ Getting Started with Phocus is fairly straight forward.
 **Step 1:** [[Install]] Phocus
 
 This will, among other things, leave you with a directory structure that looks like this:
-`/classes/`  
-`/classes/_core/`  
-`/classes/_library/`  
+`/phocus_classes/`  
+`/phocus_classes/_core/`  
+`/phocus_classes/_library/`  
 `/public_html/`  
-`/templates/`  
-`/templates/_core/`
+`/phocus_templates/`  
+`/phocus_templates/_core/`
 
 
 **Step 2:** Create your application phocus file
@@ -21,7 +21,7 @@ This is the public executable and does not need to be modified in any way, but m
 
 **Step 3:** Create your application class file
 
-*In `/classes/` create a file with the exact same name as your application
+*In `/phocus_classes/` create a file with the exact same name as your application
 *Inside this file you must create a class with the same name as the application that extends phocus_application
 *Also create `public function authenticate_id_password($ID, $password)`  (See [[To Do]])
 
