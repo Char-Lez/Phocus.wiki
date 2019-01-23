@@ -19,12 +19,7 @@ SET time_zone = "+00:00";
 /*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
 /*!40101 SET NAMES utf8mb4 */;
 
---
--- Database: `charl180_charliecompany`
---
-
 -- --------------------------------------------------------
-
 --
 -- Table structure for table `phocus_access_session`
 --
@@ -35,10 +30,6 @@ CREATE TABLE `phocus_access_session` (
   `access_token` varchar(64) NOT NULL,
   `dt_created` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
 ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
-
---
--- Indexes for dumped tables
---
 
 --
 -- Indexes for table `phocus_access_session`
